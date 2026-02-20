@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "last_updated": "2026-02-20T15:15:49",
+    "notes": "Auto-updated by Survey.py. Counts are used in Visuals.py."
+  },
+  "counts": {
+    "exercise_frequency": {
+      "Never": 1,
+      "1-2 times/week": 1,
+      "3-5 times/week": 1,
+      "Daily": 0
+    },
+    "caffeine_category": {
+      "0 cups": 0,
+      "1-2 cups": 2,
+      "3+ cups": 1
+    }
+  }
+}
